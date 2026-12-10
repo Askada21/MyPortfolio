@@ -120,7 +120,7 @@ export default function PortfolioSections() {
       </PortfolioSection>
 
       <PortfolioSection id="experience" title="Experience">
-        <p className="section-lead">From the classroom to practical experience.</p>
+        <p className="section-lead">Building skills through study and hands-on experience.</p>
         <div className="experience-list">
           {experience.map((entry) => (
             <article className="experience-entry" key={entry.title}>
