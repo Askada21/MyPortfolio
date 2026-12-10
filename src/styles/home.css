@@ -51,32 +51,19 @@
 .home-page {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(2.5rem, 6vw, 6rem);
-  width: min(100% - 6rem, 80rem);
   min-height: calc(100svh - 6rem);
-  margin-inline: auto;
-  padding-block: clamp(3rem, 7vw, 6rem);
-  border-bottom: 1px solid #cfc1d8;
 }
 
 .home-intro {
-  position: relative;
-  isolation: isolate;
   min-width: 0;
-}
-
-.home-intro::before {
-  position: absolute;
-  z-index: -1;
-  inset: -2rem;
+  align-content: center;
+  padding: clamp(3rem, 7vw, 6rem) clamp(2rem, 5vw, 5rem);
+  padding-left: max(3rem, calc((100vw - 80rem) / 2));
   background:
-    radial-gradient(ellipse 32% 20% at 15% 23%, #b949d980, transparent 100%),
-    radial-gradient(ellipse 39% 23% at 53% 20%, #ffb09b99, transparent 100%),
-    radial-gradient(ellipse 30% 15% at 20% 85%, #ff92ae99, transparent 100%),
-    radial-gradient(ellipse 30% 20% at 45% 88%, #d167cf70, transparent 100%);
-  content: '';
-  pointer-events: none;
+    radial-gradient(ellipse 28% 22% at 30% 25%, #b949d980, transparent 100%),
+    radial-gradient(ellipse 35% 25% at 60% 24%, #ffb09b99, transparent 100%),
+    radial-gradient(ellipse 28% 20% at 30% 80%, #ff92ae99, transparent 100%),
+    radial-gradient(ellipse 30% 19% at 60% 78%, #d167cf70, transparent 100%);
 }
 
 .home-heading h1 {
@@ -188,10 +175,8 @@
   position: relative;
   min-width: 0;
   width: 100%;
-  aspect-ratio: 0.85;
-  border-radius: 2rem 2rem 9rem 2rem;
+  min-height: 36rem;
   background: #19052d;
-  box-shadow: 1rem 1rem 0 #9c2eb3;
 }
 
 .data-sculpture {
@@ -200,14 +185,12 @@
   display: grid;
   place-items: center;
   overflow: hidden;
-  border-radius: inherit;
 }
 
 .data-sculpture svg {
   display: block;
-  width: 120%;
+  width: 100%;
   height: 100%;
-  transform: translateX(-4%);
 }
 
 .sculpture-labels {
@@ -266,15 +249,10 @@
   .home-navigation {
     justify-content: flex-start;
   }
-
-  .home-page {
-    gap: 2.5rem;
-  }
 }
 
 @media (max-width: 760px) {
-  .header-inner,
-  .home-page {
+  .header-inner {
     width: calc(100% - 3rem);
   }
 
@@ -285,16 +263,14 @@
 
   .home-page {
     grid-template-columns: minmax(0, 1fr);
-    gap: 3.5rem;
-    padding-block: 3rem;
   }
 
   .home-heading h1 {
     font-size: clamp(3.75rem, 15vw, 6rem);
   }
 
-  .home-intro::before {
-    inset-inline: -1rem;
+  .home-intro {
+    padding: 3rem 1.5rem;
   }
 
   .home-copy .home-description {
@@ -302,11 +278,8 @@
   }
 
   .home-art {
-    max-width: 30rem;
-    margin-inline: auto;
-    aspect-ratio: 1;
-    border-bottom-right-radius: 6rem;
-    box-shadow: 0.625rem 0.625rem 0 #9c2eb3;
+    min-height: 21rem;
+    aspect-ratio: 1.12;
   }
 
   .sculpture-labels {
