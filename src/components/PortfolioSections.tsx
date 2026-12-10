@@ -125,7 +125,7 @@ export default function PortfolioSections() {
           {experience.map((entry) => (
             <article className="experience-entry" key={entry.title}>
               <p className="entry-label">{entry.period}</p>
-              <div className="timeline-content">
+              <div className="experience-card">
                 <h3>{entry.title}</h3>
                 <p className="entry-organization">{entry.organization}</p>
                 <ul>

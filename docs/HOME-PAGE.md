@@ -6,7 +6,7 @@ The hero and profile strip share the initial desktop viewport. The complete stri
 
 ## Section structure and backgrounds
 
-Existing section titles and personal copy are retained. The December reference guides the layout: prose beside the About title, labelled rows for Skills, metadata/detail rows and topic filters for Projects, a dated timeline with bullet descriptions for Experience, two-column Certification entries, and a prominent email link plus social text links in Contact. The certification entry remains clearly labelled example copy.
+Existing section titles and personal copy are retained. The December reference guides the layout: prose beside the About title, labelled rows for Skills, metadata/detail rows and topic filters for Projects, dated glass cards with coral markers and bullet descriptions for Experience, two-column Certification entries, and a prominent email link plus social text links in Contact. The certification entry remains clearly labelled example copy.
 
 All scrolling sections use the existing dark-purple base. About, Projects and Certifications add pink/peach/purple CSS glows in varied fixed positions; other sections remain plain purple. Static variations avoid distracting movement and keep the result consistent on refresh. The home artwork stays unframed.
 
