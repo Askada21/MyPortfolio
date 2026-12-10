@@ -119,13 +119,6 @@ export const experience = [
       'Building a foundation in programming, statistics, databases and artificial intelligence, and applying these ideas through coursework and projects.',
   },
   {
-    period: '2026',
-    title: 'MongoDB Hackathon',
-    organization: 'TWorkspace, Top-8 finalist',
-    description:
-      'Developed a temporary collaborative workspace as part of a hackathon project, gaining experience turning an idea into a working application under time constraints.',
-  },
-  {
     period: '2024',
     title: 'QA Internship',
     organization: 'Visma Tech, Porto, Portugal',
