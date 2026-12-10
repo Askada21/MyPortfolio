@@ -189,6 +189,18 @@
   background: #19052d;
 }
 
+/* Continue the panel through the spacing above the profile divider. */
+.home-art::after {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  height: 1.5rem;
+  background: #19052d;
+  content: '';
+  pointer-events: none;
+}
+
 .data-sculpture {
   position: absolute;
   inset: 0;
