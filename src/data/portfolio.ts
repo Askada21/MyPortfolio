@@ -102,7 +102,7 @@ export const projects = [
   },
   {
     title: 'TWorkspace',
-    topics: ['Web', 'Hackathon'],
+    topics: ['Hackathon'],
     category: 'Collaborative application · Hackathon',
     description:
       'A temporary collaborative workspace developed during a MongoDB hackathon. The project explores how shared workspaces can help people work together in one place.',
