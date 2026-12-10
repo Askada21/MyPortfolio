@@ -44,7 +44,7 @@ export default function PortfolioSections() {
         ))}
       </PortfolioSection>
 
-      <PortfolioSection id="tech-stack" title="Tech Stack">
+      <PortfolioSection id="tech-stack" title="Skills">
         <p className="section-lead">Python and SQL at the core of my work.</p>
         <p>
           I use these tools to take data from raw records to useful insights: cleaning and storing
@@ -62,24 +62,6 @@ export default function PortfolioSections() {
             </div>
           ))}
         </dl>
-        <div className="stack-project-links" aria-label="Explore the data projects on GitHub">
-          <a
-            className="text-link"
-            href="https://github.com/Askada21/Smart_Inventory_System"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Smart Inventory System<span className="sr-only"> on GitHub (opens in a new tab)</span>
-          </a>
-          <a
-            className="text-link"
-            href="https://github.com/Askada21/Study_Tracker"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Study Tracker<span className="sr-only"> on GitHub (opens in a new tab)</span>
-          </a>
-        </div>
       </PortfolioSection>
 
       <PortfolioSection id="projects" title="Projects">
