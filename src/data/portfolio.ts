@@ -115,8 +115,7 @@ export const experience = [
     period: 'Currently studying',
     title: 'BSc (Hons) Data Science & AI',
     organization: 'Technological University Dublin',
-    description:
-      'Building a foundation in programming, statistics, databases and artificial intelligence, and applying these ideas through coursework and projects.',
+    description: 'GPA: 3.6/4.0',
   },
   {
     period: '2024',
