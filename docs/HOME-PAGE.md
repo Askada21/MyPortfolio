@@ -4,11 +4,12 @@ Only the Home page is implemented. React, TypeScript, Vite, locally hosted fonts
 
 ## Implementation
 
-- `src/pages/HomePage.tsx`: the white introduction panel and dark purple artwork panel. The desktop split follows `main.png` at approximately 40% / 60%. The brief's single, two-line name heading is used instead of the reference's duplicate name.
+- `src/pages/HomePage.tsx`: a horizontal name/navigation header, followed by a large two-line name and introduction beside a rounded dark-purple artwork panel. The supplied December layout reference guides the structure; the existing white, purple, pink and peach palette, fonts and sculpture are retained.
 - `src/styles/global.css`: reset, keyboard focus, skip link and reduced-motion support.
 - `src/styles/home.css`: layout, CSS gradient glows, buttons, navigation, responsive rules and the shared future-page notice.
 - `src/components/DataSculpture.tsx`: the original `PHOTO.png` asset, SQL/Python/Pandas labels and connecting lines in one SVG coordinate system. A runtime SVG filter removes the PNG's white paper; the source asset is unchanged. The full reference screenshot is never rendered.
-- `src/components/Navigation.tsx` and `ActionLink.tsx`: reusable navigation and action links.
+- `src/components/Navigation.tsx` and `ActionLink.tsx`: reusable header navigation and the See Projects action.
+- `src/components/SocialLinks.tsx`: accessible circular GitHub, LinkedIn and email links using saved profile details. External profiles open in a new tab; email uses `mailto:`. No CV download is included.
 - `src/data/navigation.ts`, `src/hooks/usePageRoute.ts` and `src/App.tsx`: lightweight hash routing, compatible with GitHub Pages refreshes without a server fallback.
 - `src/components/PageNotice.tsx`: one accessible native dialog for the reserved routes. Escape and Back to home dismiss it; focus returns to the invoking control or main content.
 
@@ -22,10 +23,10 @@ The previous section components, decorative illustrations, animation hook and st
 
 ## Responsive behavior
 
-- Above 1200px: approximately 40% / 60% panels.
-- 761–1200px: 46% / 54% panels to give the introduction more space.
-- Up to 760px: white introduction above the purple artwork; two-column navigation and touch-friendly actions.
-- Short desktop windows: tighter spacing; very short landscape windows scroll vertically so all controls remain reachable.
+- Desktop: horizontal header with the existing navigation links; introduction and artwork share a centred two-column hero.
+- Up to 1000px: header navigation wraps below the name.
+- Up to 760px: introduction above the artwork; navigation and social buttons wrap without horizontal scrolling.
+- Keyboard focus, reduced-motion support and existing future-page notices remain available.
 
 ## Validation and deployment
 
