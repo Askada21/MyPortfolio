@@ -39,12 +39,7 @@ export const skillGroups = [
     application:
       'Testing inventory logic and database interactions with pytest. Applying functional, regression and usability testing through my QA internship and TWorkspace hackathon role.',
   },
-  {
-    title: 'Web development',
-    items: ['HTML', 'CSS', 'JavaScript', 'React', 'TypeScript', 'Vite'],
-    application:
-      'Using HTML, CSS and JavaScript in my web development project, and React with TypeScript and Vite in this responsive portfolio.',
-  },
+
   {
     title: 'Tools & workflow',
     items: ['Git', 'GitHub', 'Jupyter Notebook', 'DBeaver', 'VS Code'],

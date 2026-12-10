@@ -26,7 +26,7 @@ The profile strip contains only the supplied facts: Based in **Dublin, Ireland**
 
 ## Skills content
 
-Skills uses seven labelled rows covering Python development, data analysis, databases/SQL, visualisation/dashboards, testing, web development and tools. Each row lists technologies and explains their application. The dark-purple background, section title and responsive editorial layout are retained. Project links are omitted from this section.
+Skills uses six labelled rows covering Python development, data analysis, databases/SQL, visualisation/dashboards, testing and tools. Each row lists technologies and explains their application. The dark-purple background, section title and responsive editorial layout are retained. Project links are omitted from this section.
 
 Content is grounded in the supplied profile/CV, [Smart Inventory System](https://github.com/Askada21/Smart_Inventory_System), [Study Tracker](https://github.com/Askada21/Study_Tracker), [Web Development Project](https://github.com/Askada21/WebDev_Project_RDE), and this portfolio. TWorkspace supports a QA/testing claim; its team's framework/database choices are not presented as Daria's development work. No model-training or proficiency-level claims are added.
 
