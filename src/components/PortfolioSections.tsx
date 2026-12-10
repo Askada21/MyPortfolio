@@ -26,7 +26,7 @@ function PortfolioSection({
   )
 }
 
-const projectTopics = ['All', 'Web', 'Hackathon'] as const
+const projectTopics = ['All', 'Data Analytics', 'Machine Learning', 'Web', 'Hackathon'] as const
 
 export default function PortfolioSections() {
   const [topic, setTopic] = useState<(typeof projectTopics)[number]>('All')

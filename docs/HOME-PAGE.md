@@ -10,11 +10,11 @@ Existing section titles and personal copy are retained. The December reference g
 
 All scrolling sections use the existing dark-purple base. About, Projects and Certifications add pink/peach/purple CSS glows in varied fixed positions; other sections remain plain purple. Static variations avoid distracting movement and keep the result consistent on refresh. The home artwork stays unframed.
 
-Project topic filters use the available project data (All, Web, Hackathon), expose their selected state to assistive technology and announce the result count. Add or edit project topics in the portfolio data and filter labels in `PortfolioSections.tsx` when adding projects.
+Project topic filters use the available project data (All, Data Analytics, Machine Learning, Web, Hackathon), expose their selected state to assistive technology and announce the result count. Add or edit project topics in the portfolio data and filter labels in `PortfolioSections.tsx` when adding projects.
 
 ## Editing content
 
-- `src/data/portfolio.ts`: biography from the supplied profile/CV and project-based skill groups; project descriptions and experience entries still retain draft copy from `docs/archive/portfolio-content.md`.
+- `src/data/portfolio.ts`: biography from the supplied profile/CV and project-based skill groups; older project descriptions and experience entries still retain draft copy from `docs/archive/portfolio-content.md`.
 - `src/components/ProfileFacts.tsx`: the home-screen location/degree strip.
 - `src/components/PortfolioSections.tsx`: shared section layouts, project filters, Certifications example and Contact copy. Certifications is explicitly an example to replace with a completed course; no credential is claimed.
 - `src/data/navigation.ts`: the section labels, IDs and header order.
@@ -49,3 +49,7 @@ npm run preview
 React, TypeScript, Vite, existing assets, locally hosted fonts and the `/MyPortfolio/` GitHub Pages base are retained. No dependencies were added. The existing deployment workflow builds `main`. The user's existing README edit is left untouched.
 
 Browser checks cover navigation targets, sticky-header clearance, active section highlighting, direct anchor refreshes, old hash bookmarks, project/contact destinations project topic filtering, the complete first-screen profile strip and horizontal overflow on desktop and narrow phones.
+
+## Added project content
+
+Four distinct projects were added from the supplied README files: Smart Inventory & Supply Chain Management System, Personal Study Tracker, Huawei TechArena 2026 click prediction, and Book Reservation System. README-8 and README-10 describe the same Study Tracker and produce one entry. Repository links use the current public repository names. Existing projects are retained. The Huawei entry describes team work and the Phase 1 outcome without presenting local validation scores as leaderboard results. Inventory recommendations use historical data and do not claim a separately trained forecasting model.
