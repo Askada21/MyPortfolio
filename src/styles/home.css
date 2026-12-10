@@ -115,36 +115,48 @@
   margin-top: 1.25rem;
 }
 
+.action-link,
+.social-link {
+  border: 1px solid #9631b04d;
+  background: linear-gradient(155deg, #ffffff8c, #ffffff26 50%, #ffffff59), #ffffff1a;
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+  box-shadow:
+    inset 0 1px 0 #ffffffd9,
+    inset 0 -1px 0 #ffffff59,
+    0 6px 20px #4813541a;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
 .action-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 3.5rem;
   padding: 0.875rem 1.75rem;
-  border: 0;
   border-radius: 999px;
-  color: #fff;
-  background: #9c2eb3;
+  color: #391044;
+  background-color: #b85cce40;
   font-size: 1.125rem;
   font-weight: 600;
   line-height: 1.35;
   text-align: center;
   text-decoration: none;
   cursor: pointer;
-  transition:
-    background 180ms ease,
-    transform 180ms ease,
-    box-shadow 180ms ease;
 }
 
 .action-link:hover {
-  transform: translateY(-2px);
-  background: #84259a;
-  box-shadow: 0 8px 24px #8e249b26;
+  border-color: #9631b080;
+  background-color: #b85cce66;
 }
 
-.action-link:active {
-  transform: translateY(0);
+.action-link:active,
+.social-link:active {
+  background-color: #b85cce66;
+  box-shadow: inset 0 2px 6px #48135426;
 }
 
 .social-links {
@@ -160,20 +172,20 @@
   justify-content: center;
   width: 3rem;
   height: 3rem;
-  border: 1px solid #cfc1d8;
   border-radius: 50%;
   color: #19052d;
   text-decoration: none;
-  transition:
-    color 180ms ease,
-    border-color 180ms ease,
-    transform 180ms ease;
 }
 
 .social-link:hover {
-  transform: translateY(-2px);
-  border-color: #9631b0;
-  color: #9631b0;
+  border-color: #9631b080;
+  background-color: #b85cce33;
+}
+
+.action-link:focus-visible,
+.social-link:focus-visible {
+  outline: 3px solid #84259a;
+  outline-offset: 4px;
 }
 
 .social-link svg {
