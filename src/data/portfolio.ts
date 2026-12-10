@@ -106,7 +106,14 @@ export const projects = [
     category: 'Collaborative application · Hackathon',
     description:
       'A temporary collaborative workspace developed during a MongoDB hackathon. The project explores how shared workspaces can help people work together in one place.',
-    technologies: ['Next.js', 'React', 'MongoDB'],
+    technologies: [
+      'Next.js',
+      'React',
+      'MongoDB',
+      'MongoDB Atlas Search',
+      'Vector Search',
+      'Automatic data deletion upon workspace expiration',
+    ],
     github: 'https://github.com/Askada21/mongo',
   },
   {

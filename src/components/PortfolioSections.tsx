@@ -103,8 +103,8 @@ export default function PortfolioSections() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  View {project.title} on GitHub
-                  <span className="sr-only"> (opens in a new tab)</span>
+                  GitHub
+                  <span className="sr-only"> for {project.title} (opens in a new tab)</span>
                 </a>
               </div>
             </article>
