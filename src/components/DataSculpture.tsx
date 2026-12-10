@@ -1,3 +1,9 @@
+const leaders = [
+  { id: 'sql', x1: 448, y1: 192, x2: 626, y2: 418, color: '#ff978d' },
+  { id: 'python', x1: 327, y1: 607, x2: 567, y2: 496, color: '#ff978d' },
+  { id: 'pandas', x1: 559, y1: 721, x2: 644, y2: 618, color: '#ce52bb' },
+] as const
+
 export default function DataSculpture() {
   return (
     <div
@@ -7,6 +13,22 @@ export default function DataSculpture() {
     >
       <svg viewBox="0 0 1040 982" aria-hidden="true" focusable="false">
         <defs>
+          {leaders.map(({ id, x1, y1, x2, y2, color }) => (
+            <linearGradient
+              key={id}
+              id={`leader-${id}-depth`}
+              gradientUnits="userSpaceOnUse"
+              x1={x1}
+              y1={y1}
+              x2={x2}
+              y2={y2}
+            >
+              <stop offset="0%" stopColor={color} />
+              <stop offset="60%" stopColor={color} />
+              <stop offset="82%" stopColor={color} stopOpacity="0.45" />
+              <stop offset="100%" stopColor={color} stopOpacity="0" />
+            </linearGradient>
+          ))}
           {/* The supplied PNG has white paper. Key it out without modifying the asset. */}
           <filter
             id="sculpture-paper"
@@ -41,10 +63,10 @@ export default function DataSculpture() {
           filter="url(#sculpture-paper)"
         />
 
-        <g className="sculpture-leaders" fill="none" strokeWidth="5">
-          <path d="M448 192 626 418" stroke="#ff978d" />
-          <path d="M327 607 567 496" stroke="#ff978d" />
-          <path d="M559 721 644 618" stroke="#ce52bb" />
+        <g className="sculpture-leaders" fill="none" strokeWidth="5" strokeLinecap="round">
+          {leaders.map(({ id, x1, y1, x2, y2 }) => (
+            <path key={id} d={`M${x1} ${y1} ${x2} ${y2}`} stroke={`url(#leader-${id}-depth)`} />
+          ))}
         </g>
 
         <g className="sculpture-labels" fill="#fff">
