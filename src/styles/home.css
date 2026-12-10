@@ -138,8 +138,9 @@
   min-height: 3.5rem;
   padding: 0.875rem 1.75rem;
   border-radius: 999px;
-  color: #391044;
-  background-color: #b85cce40;
+  border-color: #84259a80;
+  color: #fff;
+  background: linear-gradient(155deg, #ffffff30, #ffffff08 50%, #ffffff14), #84259ae6;
   font-size: 1.125rem;
   font-weight: 600;
   line-height: 1.35;
@@ -149,11 +150,15 @@
 }
 
 .action-link:hover {
-  border-color: #9631b080;
-  background-color: #b85cce66;
+  border-color: #702082;
+  background-color: #702082;
 }
 
-.action-link:active,
+.action-link:active {
+  background-color: #60206f;
+  box-shadow: inset 0 2px 6px #48135440;
+}
+
 .social-link:active {
   background-color: #b85cce66;
   box-shadow: inset 0 2px 6px #48135426;
