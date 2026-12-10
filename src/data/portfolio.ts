@@ -15,6 +15,7 @@ export const skillGroups = [
 export const projects = [
   {
     title: 'TWorkspace',
+    topics: ['Web', 'Hackathon'],
     category: 'Collaborative application · Hackathon',
     description:
       'A temporary collaborative workspace developed during a MongoDB hackathon. The project explores how shared workspaces can help people work together in one place.',
@@ -23,6 +24,7 @@ export const projects = [
   },
   {
     title: 'Web Development Project',
+    topics: ['Web'],
     category: 'Web development · Academic project',
     description:
       'A responsive website built with HTML, CSS and JavaScript. This project gave me practice with page structure, interactive filtering, navigation and form validation.',
