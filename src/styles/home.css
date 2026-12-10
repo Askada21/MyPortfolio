@@ -4,6 +4,10 @@
 }
 
 .site-header {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  background: #fff;
   border-bottom: 1px solid #cfc1d8;
 }
 
@@ -43,6 +47,7 @@
   transition: color 180ms ease;
 }
 
+.home-navigation a[aria-current],
 .home-navigation a:hover {
   color: #9631b0;
   text-decoration: underline;
@@ -197,45 +202,6 @@
   font-family: 'DM Mono', monospace;
   font-size: 32px;
   font-weight: 400;
-}
-
-.page-notice {
-  width: min(28rem, calc(100% - 2.5rem));
-  padding: clamp(1.5rem, 5vw, 2.5rem);
-  border: 1px solid #cfc1d8;
-  border-radius: 1.5rem;
-  color: #19052d;
-  background: #fff;
-  box-shadow: 0 1.5rem 6rem #19052d30;
-}
-
-.page-notice::backdrop {
-  background: #19052d99;
-  backdrop-filter: blur(6px);
-}
-
-.notice-eyebrow {
-  margin-top: 0;
-  color: #84259a;
-  font-family: 'DM Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-}
-
-.page-notice h2 {
-  margin-block: 1rem;
-  font-size: 2rem;
-}
-
-.page-notice p {
-  line-height: 1.6;
-}
-
-.page-notice .action-link {
-  width: 100%;
-  min-height: 3.25rem;
-  margin-top: 1rem;
-  font-size: 1rem;
 }
 
 @media (max-width: 1000px) {
