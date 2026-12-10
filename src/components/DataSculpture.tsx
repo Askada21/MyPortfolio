@@ -8,10 +8,27 @@ export default function DataSculpture() {
       <svg viewBox="0 0 1040 982" aria-hidden="true" focusable="false">
         <defs>
           {/* The supplied PNG has white paper. Key it out without modifying the asset. */}
-          <filter id="sculpture-paper" colorInterpolationFilters="sRGB">
+          <filter
+            id="sculpture-paper"
+            x="-25%"
+            y="-30%"
+            width="150%"
+            height="160%"
+            colorInterpolationFilters="sRGB"
+          >
             <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -1 -1 -1 0 3" />
-            <feColorMatrix type="saturate" values="1.4" />
             <feComposite in2="SourceGraphic" operator="in" />
+            <feColorMatrix type="saturate" values="1.05" />
+            {/* Smooth the grain and feather the silhouette, then add a wider, faint glow. */}
+            <feGaussianBlur stdDeviation="16" result="soft-shape" />
+            <feGaussianBlur in="soft-shape" stdDeviation="22" />
+            <feComponentTransfer>
+              <feFuncA type="linear" slope="0.4" />
+            </feComponentTransfer>
+            <feMerge>
+              <feMergeNode />
+              <feMergeNode in="soft-shape" />
+            </feMerge>
           </filter>
         </defs>
 
