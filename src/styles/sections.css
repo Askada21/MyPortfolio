@@ -274,6 +274,11 @@ html {
   padding-top: 2rem;
 }
 
+.experience-entry > .entry-label {
+  position: relative;
+  top: calc(2.125rem + 1px - 0.8em);
+}
+
 .section-experience {
   background-image:
     radial-gradient(ellipse 26rem 22rem at 95% 85%, #ce52bb26, transparent 90%),
@@ -423,6 +428,7 @@ html {
     margin-left: 1.25rem;
   }
   .experience-entry > .entry-label {
+    top: 0;
     margin-left: 1.25rem;
   }
   .experience-list::before {
