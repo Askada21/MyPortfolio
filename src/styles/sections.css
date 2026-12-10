@@ -247,6 +247,29 @@ html {
   margin-top: 0;
   color: #ffb09b;
 }
+.experience-list {
+  position: relative;
+}
+
+.experience-list::before {
+  position: absolute;
+  top: 4rem;
+  bottom: 1rem;
+  left: calc(25% + 0.375rem + 1px);
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    #ff978d00,
+    #ff978d99 8%,
+    #d167cf99 55%,
+    #d167cf40 82%,
+    #d167cf00
+  );
+  box-shadow: 0 0 8px #d167cf33;
+  content: '';
+  pointer-events: none;
+}
+
 .experience-entry {
   padding-top: 2rem;
 }
@@ -280,7 +303,10 @@ html {
   height: 0.75rem;
   border-radius: 50%;
   background: #ff978d;
-  box-shadow: 0 0 12px #ff978d33;
+  box-shadow:
+    0 0 0 4px #ff978d0d,
+    0 0 14px #ff978d66,
+    0 0 24px #ce52bb40;
   content: '';
 }
 
@@ -395,6 +421,13 @@ html {
   }
   .experience-card {
     margin-left: 1.25rem;
+  }
+  .experience-entry > .entry-label {
+    margin-left: 1.25rem;
+  }
+  .experience-list::before {
+    top: 7.5rem;
+    left: calc(0.375rem + 1px);
   }
   .experience-card::before {
     left: -1.25rem;
