@@ -1,8 +1,10 @@
-// Editable example copy based on the profile and content saved in this repository.
+// About is based on the supplied profile and CV. Other sections retain editable draft copy.
 export const aboutParagraphs = [
-  "I'm a Data Science & AI student at Technological University Dublin, based in Dublin, Ireland. I'm interested in using data and code to understand problems and build practical solutions.",
-  'Through university work and personal projects, I am developing my skills in Python, SQL, statistics and software development. I enjoy exploring datasets, asking useful questions and turning what I learn into something people can use.',
-  'I am looking for opportunities to learn from others, contribute to meaningful projects and grow my experience in data and technology.',
+  "I'm a second-year Data Science & AI student at Technological University Dublin, based in Dublin, Ireland. My interests lie in data analytics and software development: understanding what data can tell us and building applications that solve practical problems.",
+  'I work mainly with Python and SQL, using databases such as PostgreSQL and SQLite to organise, analyse and visualise data. My projects include a Smart Inventory System with interactive dashboards for exploring retail sales and stock levels, and a Study Tracker that uses Pandas and Matplotlib to explore patterns in study habits, productivity and sleep.',
+  'During an international QA internship at Visma Tech in Porto, Portugal, I carried out manual functional and regression testing of a corporate planning application, reported defects and verified fixes while working with a multidisciplinary team. That experience strengthened my interest in software quality and the care that goes into building reliable applications.',
+  'I also joined the MongoDB Student Builder Day hackathon as a QA tester on TWorkspace, carrying out functional and usability testing and suggesting improvements to the user experience. Our team delivered and deployed a MongoDB-powered application within five hours and achieved a top-eight placement.',
+  "I'm looking for internship opportunities in Data Analytics and Software Development where I can contribute my skills, learn from experienced colleagues and work on real-world challenges. I enjoy collaborative projects that bring together analytical thinking, clear communication and practical problem-solving.",
 ]
 
 export const skillGroups = [
