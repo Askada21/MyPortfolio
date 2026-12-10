@@ -45,19 +45,41 @@ export default function PortfolioSections() {
       </PortfolioSection>
 
       <PortfolioSection id="tech-stack" title="Tech Stack">
-        <p className="section-lead">The tools I’m learning and using to bring ideas to life.</p>
+        <p className="section-lead">Python and SQL at the core of my work.</p>
         <p>
-          My focus is on Python and SQL for working with data, alongside the programming and web
-          development tools I use in university and personal projects.
+          I use these tools to take data from raw records to useful insights: cleaning and storing
+          it, exploring patterns, and building applications and dashboards. Here’s how I put them
+          into practice across my projects.
         </p>
         <dl className="skills-table">
-          {skillGroups.map(({ title, items }) => (
+          {skillGroups.map(({ title, items, application }) => (
             <div className="skill-row" key={title}>
               <dt>{title}</dt>
-              <dd>{items.join(', ')}</dd>
+              <dd>
+                <p className="skill-technologies">{items.join(', ')}</p>
+                <p className="skill-application">{application}</p>
+              </dd>
             </div>
           ))}
         </dl>
+        <div className="stack-project-links" aria-label="Explore the data projects on GitHub">
+          <a
+            className="text-link"
+            href="https://github.com/Askada21/Smart_Inventory_System"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Smart Inventory System<span className="sr-only"> on GitHub (opens in a new tab)</span>
+          </a>
+          <a
+            className="text-link"
+            href="https://github.com/Askada21/Study_Tracker"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Study Tracker<span className="sr-only"> on GitHub (opens in a new tab)</span>
+          </a>
+        </div>
       </PortfolioSection>
 
       <PortfolioSection id="projects" title="Projects">

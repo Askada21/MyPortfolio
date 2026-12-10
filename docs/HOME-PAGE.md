@@ -14,7 +14,7 @@ Project topic filters use the available project data (All, Web, Hackathon), expo
 
 ## Editing content
 
-- `src/data/portfolio.ts`: editable example biography, skill groups, project descriptions/links and experience entries, based on the content preserved in `docs/archive/portfolio-content.md`.
+- `src/data/portfolio.ts`: biography from the supplied profile/CV and project-based skill groups; project descriptions and experience entries still retain draft copy from `docs/archive/portfolio-content.md`.
 - `src/components/ProfileFacts.tsx`: the home-screen location/degree strip.
 - `src/components/PortfolioSections.tsx`: shared section layouts, project filters, Certifications example and Contact copy. Certifications is explicitly an example to replace with a completed course; no credential is claimed.
 - `src/data/navigation.ts`: the section labels, IDs and header order.
@@ -23,6 +23,12 @@ Project topic filters use the available project data (All, Web, Hackathon), expo
 - `src/styles/home.css` and `src/styles/sections.css`: hero styling, plain/glowing dark-purple sections, sticky navigation and responsive layout.
 
 The profile strip contains only the supplied facts: Based in **Dublin, Ireland** and Studying **BSc (Hons) Data Science & AI, TU Dublin**. No graduation date or latest role was copied from the reference portfolio.
+
+## Tech Stack content
+
+Tech Stack uses seven labelled rows covering Python development, data analysis, databases/SQL, visualisation/dashboards, testing, web development and tools. Each row lists technologies and explains their application. The dark-purple background, section title and responsive editorial layout are retained. The two data projects have direct GitHub links beneath the rows.
+
+Content is grounded in the supplied profile/CV, [Smart Inventory System](https://github.com/Askada21/Smart_Inventory_System), [Study Tracker](https://github.com/Askada21/Study_Tracker), [Web Development Project](https://github.com/Askada21/WebDev_Project_RDE), and this portfolio. TWorkspace supports a QA/testing claim; its team's framework/database choices are not presented as Daria's development work. No model-training or proficiency-level claims are added.
 
 ## Navigation
 

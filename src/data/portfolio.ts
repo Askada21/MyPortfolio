@@ -1,4 +1,5 @@
-// About is based on the supplied profile and CV. Other sections retain editable draft copy.
+// About and Tech Stack are based on the supplied profile, CV and project repositories.
+// Projects and Experience retain editable draft copy.
 export const aboutParagraphs = [
   "I'm a second-year Data Science & AI student at Technological University Dublin, based in Dublin, Ireland. My interests lie in data analytics and software development: understanding what data can tell us and building applications that solve practical problems.",
   'I work mainly with Python and SQL, using databases such as PostgreSQL and SQLite to organise, analyse and visualise data. My projects include a Smart Inventory System with interactive dashboards for exploring retail sales and stock levels, and a Study Tracker that uses Pandas and Matplotlib to explore patterns in study habits, productivity and sleep.',
@@ -8,10 +9,48 @@ export const aboutParagraphs = [
 ]
 
 export const skillGroups = [
-  { title: 'Programming', items: ['Python', 'SQL', 'Java', 'C', 'JavaScript'] },
-  { title: 'Data & analysis', items: ['Pandas', 'PostgreSQL', 'Excel', 'Orange Data Mining'] },
-  { title: 'Web development', items: ['HTML', 'CSS', 'JavaScript', 'PHP'] },
-  { title: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'DBeaver'] },
+  {
+    title: 'Python development',
+    items: ['Python', 'Object-oriented programming', 'Tkinter'],
+    application:
+      'Building modular business logic in Smart Inventory System and a desktop interface for exploring and recording study sessions in Study Tracker.',
+  },
+  {
+    title: 'Data analysis',
+    items: ['Pandas', 'NumPy', 'Data cleaning', 'Aggregation'],
+    application:
+      'Preparing retail data, calculating sales and stock metrics, and exploring patterns in study habits, productivity and sleep.',
+  },
+  {
+    title: 'Databases & SQL',
+    items: ['SQL', 'PostgreSQL', 'SQLite', 'Psycopg2'],
+    application:
+      'Designing relational tables, writing joins and summary queries, and connecting Python applications to databases for inventory and study records.',
+  },
+  {
+    title: 'Visualisation & dashboards',
+    items: ['Streamlit', 'Plotly', 'Matplotlib'],
+    application:
+      'Creating interactive sales and inventory dashboards with Streamlit and Plotly, and study analytics charts with Matplotlib.',
+  },
+  {
+    title: 'Testing & quality',
+    items: ['pytest', 'Unit & integration testing', 'Mocking', 'Manual testing'],
+    application:
+      'Testing inventory logic and database interactions with pytest. Applying functional, regression and usability testing through my QA internship and TWorkspace hackathon role.',
+  },
+  {
+    title: 'Web development',
+    items: ['HTML', 'CSS', 'JavaScript', 'React', 'TypeScript', 'Vite'],
+    application:
+      'Using HTML, CSS and JavaScript in my web development project, and React with TypeScript and Vite in this responsive portfolio.',
+  },
+  {
+    title: 'Tools & workflow',
+    items: ['Git', 'GitHub', 'Jupyter Notebook', 'DBeaver', 'VS Code'],
+    application:
+      'Managing project versions, exploring datasets in notebooks, inspecting PostgreSQL tables and queries, and developing applications in VS Code.',
+  },
 ]
 
 export const projects = [
