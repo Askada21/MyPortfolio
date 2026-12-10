@@ -42,7 +42,7 @@ export const skillGroups = [
 
   {
     title: 'Tools & workflow',
-    items: ['Git', 'GitHub', 'Jupyter Notebook', 'DBeaver', 'VS Code'],
+    items: ['Git', 'Jupyter Notebook', 'DBeaver'],
     application:
       'Managing project versions, exploring datasets in notebooks, inspecting PostgreSQL tables and queries, and developing applications in VS Code.',
   },
@@ -52,7 +52,7 @@ export const projects = [
   {
     title: 'Smart Inventory & Supply Chain Management System',
     topics: ['Data Analytics'],
-    category: 'Business analytics, Personal Project',
+    category: 'Personal Project',
     description:
       'A Python and PostgreSQL application that analyses 73,100 historical retail records across five stores and 20 products. Interactive dashboards explore sales, stock coverage and stockout risk, while configurable replenishment recommendations support inventory planning. Includes data quality validation and automated unit and integration tests.',
     technologies: [
@@ -70,16 +70,16 @@ export const projects = [
   {
     title: 'Personal Study Tracker',
     topics: ['Data Analytics'],
-    category: 'Data analysis & desktop application, Academic project',
+    category: 'Academic project',
     description:
       'A desktop application that turns my manually recorded study observations into an explorable dataset. Python validates CSV records and loads them into SQLite; Pandas and Matplotlib analyse study time, productivity and sleep. The Tkinter interface includes a dashboard, record filters, SQL reports, eight analyses and a validated form for adding daily observations.',
-    technologies: ['Python', 'SQLite', 'SQL', 'Pandas', 'Matplotlib', 'Tkinter'],
+    technologies: ['Python', 'SQLite', 'Pandas', 'Matplotlib', 'Tkinter'],
     github: 'https://github.com/Askada21/Study_Tracker',
   },
   {
-    title: 'Huawei TechArena 2026 — Click Prediction',
+    title: 'Huawei TechArena 2026 | Machine Learning-Based Click Prediction',
     topics: ['Machine Learning', 'Hackathon'],
-    category: 'Recommendation systems, Team competition',
+    category: 'Hackathon',
     description:
       'Our seven-person student team developed a recommendation click prediction system for Phase 1 of Huawei Ireland TechArena. Working with over 6.8 million training rows, we explored LightGBM baselines, user–item history, matrix factorisation, temporal features and ensembles. We evaluated experiments with temporal validation and ROC AUC; our team did not advance to Phase 2.',
     technologies: [
@@ -92,41 +92,24 @@ export const projects = [
     github: 'https://github.com/Askada21/Huawei_Hackathon',
   },
   {
+    title: 'TWorkspace | MongoDB Student Builder Day Hackathon',
+    topics: ['Hackathon'],
+    category: 'Hackathon',
+    description:
+      'Conducted functional and usability testing, identifying software defects and recommending improvements to enhance the user experience. Collaborated with a development team to successfully deliver and deploy a MongoDB-powered application within a five-hour hackathon, achieving a top 8 team placement.',
+    technologies: ['Next.js', 'React', 'MongoDB', 'MongoDB Atlas Search', 'Vector Search'],
+    github: 'https://github.com/Askada21/mongo',
+  },
+  {
     title: 'Book Reservation System',
     topics: ['Web'],
-    category: 'Full-stack web application, Academic project',
+    category: 'Academic project',
     description:
       'A PHP and MySQL library application where users can register, log in, search by title, author or category, and reserve or cancel available books. Includes session-based authentication, password hashing, prepared statements and reservation transactions, with a paginated catalogue and a personal reservations page.',
     technologies: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'XAMPP'],
     github: 'https://github.com/Askada21/Book_Reservation_System-',
   },
-  {
-    title: 'TWorkspace',
-    topics: ['Hackathon'],
-    category: 'Collaborative application, Hackathon',
-    description:
-      'A temporary collaborative workspace developed during a MongoDB hackathon. The project explores how shared workspaces can help people work together in one place.',
-    technologies: [
-      'Next.js',
-      'React',
-      'MongoDB',
-      'MongoDB Atlas Search',
-      'Vector Search',
-      'Automatic data deletion upon workspace expiration',
-    ],
-    github: 'https://github.com/Askada21/mongo',
-  },
-  {
-    title: 'Web Development Project',
-    topics: ['Web'],
-    category: 'Web development, Academic project',
-    description:
-      'A responsive website built with HTML, CSS and JavaScript. This project gave me practice with page structure, interactive filtering, navigation and form validation.',
-    technologies: ['HTML', 'CSS', 'JavaScript'],
-    github: 'https://github.com/Askada21/WebDev_Project_RDE',
-  },
 ]
-
 export const experience = [
   {
     period: 'Currently studying',
