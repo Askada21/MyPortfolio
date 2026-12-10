@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Huawei TechArena 2026: click prediction workflow</title>
+<desc id="desc">Project illustration showing candidate events and click history, feature engineering, model ensembles and click probabilities. Temporal validation uses ROC AUC. This is a workflow illustration, not an application screenshot or performance chart.</desc>
+<defs><radialGradient id="glow"><stop stop-color="#b555bd" stop-opacity=".35"/><stop offset="1" stop-color="#19052d" stop-opacity="0"/></radialGradient><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".13"/><stop offset="1" stop-color="#ffffff" stop-opacity=".03"/></linearGradient></defs>
+<rect width="1440" height="900" fill="#19052d"/><ellipse cx="1200" cy="180" rx="560" ry="440" fill="url(#glow)"/>
+<g font-family="Arial, sans-serif" fill="#fff">
+<text x="88" y="100" font-size="24" fill="#ffb09b" letter-spacing="3">HUAWEI TECHARENA 2026</text>
+<text x="88" y="174" font-size="54" font-weight="700">Predicting the next click</text>
+<text x="88" y="226" font-size="27" fill="#d8cce2">Recommendation systems • Team competition</text>
+<g fill="none" stroke="#d167cf" stroke-width="3"><path d="M380 446H422M722 446H764M1064 446H1106"/></g>
+<g stroke="#e9c9f5" stroke-opacity=".35" fill="url(#glass)">
+<rect x="88" y="320" width="292" height="254" rx="24"/><rect x="422" y="320" width="300" height="254" rx="24"/><rect x="764" y="320" width="300" height="254" rx="24"/><rect x="1106" y="320" width="246" height="254" rx="24"/>
+</g>
+<g font-size="25" font-weight="700"><text x="116" y="374">Candidate events</text><text x="450" y="374">Feature engineering</text><text x="792" y="374">Model ensembles</text><text x="1134" y="374">Predictions</text></g>
+<g font-size="25" fill="#e3d7ed"><text x="116" y="438">10 candidate items</text><text x="116" y="482">User click history</text><text x="116" y="526">6.8M+ training rows</text><text x="450" y="438">Temporal context</text><text x="450" y="482">User–item history</text><text x="450" y="526">Candidate features</text><text x="792" y="438">LightGBM baselines</text><text x="792" y="482">Matrix factorisation</text><text x="792" y="526">Combined scores</text><text x="1134" y="438">Click probability</text><text x="1134" y="482">for each</text><text x="1134" y="526">candidate row</text></g>
+<rect x="88" y="628" width="1264" height="114" rx="24" fill="url(#glass)" stroke="#e9c9f5" stroke-opacity=".25"/>
+<text x="120" y="677" font-size="27" font-weight="700">Temporal validation</text><text x="120" y="718" font-size="25" fill="#d8cce2">Train on earlier events • Validate on later events • Evaluate with ROC AUC</text>
+<text x="88" y="830" font-size="23" fill="#d8cce2">Project workflow illustration</text>
+</g></svg>

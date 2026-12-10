@@ -53,3 +53,9 @@ Browser checks cover navigation targets, sticky-header clearance, active section
 ## Added project content
 
 Four distinct projects were added from the supplied README files: Smart Inventory & Supply Chain Management System, Personal Study Tracker, Huawei TechArena 2026 click prediction, and Book Reservation System. README-8 and README-10 describe the same Study Tracker and produce one entry. Repository links use the current public repository names. Existing projects are retained. The Huawei entry describes team work and the Phase 1 outcome without presenting local validation scores as leaderboard results. Inventory recommendations use historical data and do not claim a separately trained forecasting model.
+
+## Project previews
+
+Each project has one expandable image beneath its title. Screenshots are stored locally in `public/assets/projects/` and use the GitHub Pages base path. Smart Inventory, Study Tracker and Book Reservation use original screenshots from their public repositories. TWorkspace uses a capture of the user-supplied public site at https://workspace-ystq.onrender.com/. Huawei uses a clearly labelled workflow illustration based on its README, without fabricated scores or a simulated application interface.
+
+`ProjectScreenshot.tsx` provides a native modal dialog: close button, Escape, backdrop dismissal, background scroll lock, focus containment and return to the opener. GitHub links remain separate. Preview images load lazily, preserve their full aspect ratio within the frame, and include descriptive alternative text.

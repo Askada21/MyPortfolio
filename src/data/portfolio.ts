@@ -48,7 +48,17 @@ export const skillGroups = [
   },
 ]
 
-export const projects = [
+type Project = {
+  title: string
+  topics: string[]
+  category: string
+  description: string
+  technologies: string[]
+  github: string
+  screenshot?: { src: string; alt: string; kind?: 'illustration' }
+}
+
+export const projects: Project[] = [
   {
     title: 'Smart Inventory & Supply Chain Management System',
     topics: ['Data Analytics'],
@@ -66,6 +76,10 @@ export const projects = [
       'pytest',
     ],
     github: 'https://github.com/Askada21/Smart_Inventory_System',
+    screenshot: {
+      src: 'assets/projects/smart-inventory.png',
+      alt: 'Sales Analytics dashboard with revenue metrics and a monthly revenue chart',
+    },
   },
   {
     title: 'Personal Study Tracker',
@@ -75,6 +89,10 @@ export const projects = [
       'A desktop application that turns my manually recorded study observations into an explorable dataset. Python validates CSV records and loads them into SQLite; Pandas and Matplotlib analyse study time, productivity and sleep. The Tkinter interface includes a dashboard, record filters, SQL reports, eight analyses and a validated form for adding daily observations.',
     technologies: ['Python', 'SQLite', 'Pandas', 'Matplotlib', 'Tkinter'],
     github: 'https://github.com/Askada21/Study_Tracker',
+    screenshot: {
+      src: 'assets/projects/study-tracker.png',
+      alt: 'Study Tracker dashboard with session statistics and a subject study-hours chart',
+    },
   },
   {
     title: 'Huawei TechArena 2026 | Machine Learning-Based Click Prediction',
@@ -90,6 +108,11 @@ export const projects = [
       'Ensembling',
     ],
     github: 'https://github.com/Askada21/Huawei_Hackathon',
+    screenshot: {
+      src: 'assets/projects/huawei-workflow.svg',
+      alt: 'Illustrated click prediction workflow: candidate events, feature engineering, model ensembles and probabilities',
+      kind: 'illustration',
+    },
   },
   {
     title: 'TWorkspace | MongoDB Student Builder Day Hackathon',
@@ -99,6 +122,10 @@ export const projects = [
       'Conducted functional and usability testing, identifying software defects and recommending improvements to enhance the user experience. Collaborated with a development team to successfully deliver and deploy a MongoDB-powered application within a five-hour hackathon, achieving a top 8 team placement.',
     technologies: ['Next.js', 'React', 'MongoDB', 'MongoDB Atlas Search', 'Vector Search'],
     github: 'https://github.com/Askada21/mongo',
+    screenshot: {
+      src: 'assets/projects/tworkspace.jpg',
+      alt: 'TWorkspace landing page with create workspace and join by PIN forms',
+    },
   },
   {
     title: 'Book Reservation System',
@@ -108,6 +135,10 @@ export const projects = [
       'A PHP and MySQL library application where users can register, log in, search by title, author or category, and reserve or cancel available books. Includes session-based authentication, password hashing, prepared statements and reservation transactions, with a paginated catalogue and a personal reservations page.',
     technologies: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'XAMPP'],
     github: 'https://github.com/Askada21/Book_Reservation_System-',
+    screenshot: {
+      src: 'assets/projects/book-reservation.png',
+      alt: 'Book Reservation System home page with search and an illustrated bookshelf',
+    },
   },
 ]
 export const experience = [

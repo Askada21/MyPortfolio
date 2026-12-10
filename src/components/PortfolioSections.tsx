@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import { aboutParagraphs, experience, projects, skillGroups } from '../data/portfolio'
+import ProjectScreenshot from './ProjectScreenshot'
 import '../styles/sections.css'
 
 function PortfolioSection({
@@ -98,6 +99,9 @@ export default function PortfolioSections() {
               </p>
               <div className="project-details">
                 <h3>{project.title}</h3>
+                {project.screenshot && (
+                  <ProjectScreenshot title={project.title} image={project.screenshot} />
+                )}
                 <p>{project.description}</p>
                 <ul className="technology-list" aria-label="Technologies used">
                   {project.technologies.map((technology) => (
