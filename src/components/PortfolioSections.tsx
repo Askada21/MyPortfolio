@@ -138,9 +138,9 @@ export default function PortfolioSections() {
         </p>
         <article className="certification-example">
           <div>
-            <p className="entry-label">Example entry · replace with your completed course</p>
+            <p className="entry-label">Example entry, replace with your completed course</p>
             <h3>Course or certification title</h3>
-            <p className="entry-organization">Provider · Year completed</p>
+            <p className="entry-organization">Provider, Year completed</p>
           </div>
           <p>
             “Through this course, I developed my understanding of [topic] and practised [skill]. I

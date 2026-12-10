@@ -52,7 +52,7 @@ export const projects = [
   {
     title: 'Smart Inventory & Supply Chain Management System',
     topics: ['Data Analytics'],
-    category: 'Business analytics · Academic project',
+    category: 'Business analytics, Personal Project',
     description:
       'A Python and PostgreSQL application that analyses 73,100 historical retail records across five stores and 20 products. Interactive dashboards explore sales, stock coverage and stockout risk, while configurable replenishment recommendations support inventory planning. Includes data quality validation and automated unit and integration tests.',
     technologies: [
@@ -70,7 +70,7 @@ export const projects = [
   {
     title: 'Personal Study Tracker',
     topics: ['Data Analytics'],
-    category: 'Data analysis & desktop application · Academic project',
+    category: 'Data analysis & desktop application, Academic project',
     description:
       'A desktop application that turns my manually recorded study observations into an explorable dataset. Python validates CSV records and loads them into SQLite; Pandas and Matplotlib analyse study time, productivity and sleep. The Tkinter interface includes a dashboard, record filters, SQL reports, eight analyses and a validated form for adding daily observations.',
     technologies: ['Python', 'SQLite', 'SQL', 'Pandas', 'Matplotlib', 'Tkinter'],
@@ -79,7 +79,7 @@ export const projects = [
   {
     title: 'Huawei TechArena 2026 — Click Prediction',
     topics: ['Machine Learning', 'Hackathon'],
-    category: 'Recommendation systems · Team competition',
+    category: 'Recommendation systems, Team competition',
     description:
       'Our seven-person student team developed a recommendation click prediction system for Phase 1 of Huawei Ireland TechArena. Working with over 6.8 million training rows, we explored LightGBM baselines, user–item history, matrix factorisation, temporal features and ensembles. We evaluated experiments with temporal validation and ROC AUC; our team did not advance to Phase 2.',
     technologies: [
@@ -94,7 +94,7 @@ export const projects = [
   {
     title: 'Book Reservation System',
     topics: ['Web'],
-    category: 'Full-stack web application · Academic project',
+    category: 'Full-stack web application, Academic project',
     description:
       'A PHP and MySQL library application where users can register, log in, search by title, author or category, and reserve or cancel available books. Includes session-based authentication, password hashing, prepared statements and reservation transactions, with a paginated catalogue and a personal reservations page.',
     technologies: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'XAMPP'],
@@ -103,7 +103,7 @@ export const projects = [
   {
     title: 'TWorkspace',
     topics: ['Hackathon'],
-    category: 'Collaborative application · Hackathon',
+    category: 'Collaborative application, Hackathon',
     description:
       'A temporary collaborative workspace developed during a MongoDB hackathon. The project explores how shared workspaces can help people work together in one place.',
     technologies: [
@@ -119,7 +119,7 @@ export const projects = [
   {
     title: 'Web Development Project',
     topics: ['Web'],
-    category: 'Web development · Academic project',
+    category: 'Web development, Academic project',
     description:
       'A responsive website built with HTML, CSS and JavaScript. This project gave me practice with page structure, interactive filtering, navigation and form validation.',
     technologies: ['HTML', 'CSS', 'JavaScript'],
@@ -138,14 +138,14 @@ export const experience = [
   {
     period: '2026',
     title: 'MongoDB Hackathon',
-    organization: 'TWorkspace · Top-8 finalist',
+    organization: 'TWorkspace, Top-8 finalist',
     description:
       'Developed a temporary collaborative workspace as part of a hackathon project, gaining experience turning an idea into a working application under time constraints.',
   },
   {
     period: '2024',
     title: 'QA Internship',
-    organization: 'Visma Tech · Porto, Portugal',
+    organization: 'Visma Tech, Porto, Portugal',
     description:
       'Gained practical experience in software testing and quality assurance, learning how careful testing supports reliable applications and development workflows.',
   },
