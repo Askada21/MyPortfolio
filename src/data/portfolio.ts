@@ -186,7 +186,7 @@ export const experience = [
     description: 'GPA: 3.6/4.0',
   },
   {
-    period: '2024',
+    period: '2025',
     title: 'QA Internship',
     organization: 'Visma Tech, Porto, Portugal',
     description:
