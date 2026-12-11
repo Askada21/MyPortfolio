@@ -78,7 +78,6 @@
 
 .home-heading h1 {
   margin: 0 0 1.5rem;
-  transform: translateX(-0.055em);
   font-family: 'Inter', sans-serif;
   font-size: clamp(3.5rem, 6.8vw, 6.5rem);
   font-weight: 700;
@@ -88,6 +87,13 @@
 
 .home-heading h1 span {
   display: block;
+  /* Match the visible Inter glyph edge to the smaller role text below. */
+  --role-glyph-inset: clamp(1.1865px, 0.098877vw, 1.4502px);
+  transform: translateX(calc(var(--role-glyph-inset) - 0.065918em));
+}
+
+.home-heading h1 span:last-child {
+  transform: translateX(calc(var(--role-glyph-inset) - 0.045898em));
 }
 
 .home-copy {
