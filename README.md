@@ -1,6 +1,6 @@
-# Daria Osypova — Portfolio
+# Daria Osypova - Portfolio
 
-Personal portfolio of Daria Osypova, a Data Science & AI student at Technological University Dublin, based in Dublin, Ireland. It showcases my data analytics, software development and machine learning projects, practical experience and certifications.
+My personal portfolio as a Data Science & AI student at TU Dublin, showcasing my data analytics, software development and machine learning projects.
 
 ## Live demo
 
