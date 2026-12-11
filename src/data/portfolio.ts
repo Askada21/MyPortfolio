@@ -41,7 +41,8 @@ type Project = {
   description: string
   highlights?: string[]
   technologies: string[]
-  github: string
+  url: string
+  linkLabel?: string
   screenshot?: { src: string; alt: string; kind?: 'illustration' }
   screenshots?: { src: string; alt: string }[]
 }
@@ -64,7 +65,7 @@ export const projects: Project[] = [
       'Plotly',
       'pytest',
     ],
-    github: 'https://github.com/Askada21/Smart_Inventory_System',
+    url: 'https://github.com/Askada21/Smart_Inventory_System',
     screenshot: {
       src: 'assets/projects/smart-inventory.png',
       alt: 'Sales Analytics dashboard with revenue metrics and a monthly revenue chart',
@@ -77,7 +78,7 @@ export const projects: Project[] = [
     description:
       'I built a desktop app to turn my daily study records into insights about study time, productivity and sleep. It brings together a Tkinter dashboard, SQL reports and eight analyses, with filters and a form for recording new sessions.',
     technologies: ['Python', 'SQLite', 'Pandas', 'Matplotlib', 'Tkinter'],
-    github: 'https://github.com/Askada21/Study_Tracker',
+    url: 'https://github.com/Askada21/Study_Tracker',
     screenshot: {
       src: 'assets/projects/study-tracker-dashboard.png',
       alt: 'Study Tracker dashboard with session statistics and a subject study-hours chart',
@@ -119,7 +120,7 @@ export const projects: Project[] = [
       'Matrix factorisation',
       'Ensembling',
     ],
-    github: 'https://github.com/Askada21/Huawei_Hackathon',
+    url: 'https://github.com/Askada21/Huawei_Hackathon',
   },
   {
     title: 'TWorkspace | MongoDB Student Builder Day Hackathon',
@@ -129,7 +130,8 @@ export const projects: Project[] = [
       'I tested a collaborative MongoDB-powered workspace, reporting functional defects and recommending usability improvements. Our team delivered and deployed the application during a five-hour hackathon, earning a top-eight placement.',
     highlights: ['Built in 5 hours', 'Top-eight team placement'],
     technologies: ['Next.js', 'React', 'MongoDB', 'MongoDB Atlas Search', 'Vector Search'],
-    github: 'https://github.com/Askada21/mongo',
+    url: 'https://workspace-ystq.onrender.com',
+    linkLabel: 'Live Demo',
     screenshot: {
       src: 'assets/projects/tworkspace.jpg',
       alt: 'TWorkspace landing page with create workspace and join by PIN forms',
@@ -152,7 +154,7 @@ export const projects: Project[] = [
     description:
       'I built a PHP and MySQL library application where readers can find books and manage reservations. It combines searchable listings and personal reservations with login, password hashing and prepared database statements.',
     technologies: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'XAMPP'],
-    github: 'https://github.com/Askada21/Book_Reservation_System-',
+    url: 'https://github.com/Askada21/Book_Reservation_System-',
     screenshot: {
       src: 'assets/projects/book-reservation.png',
       alt: 'Book Reservation System home page with search and an illustrated bookshelf',

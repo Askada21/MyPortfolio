@@ -12,7 +12,7 @@ My personal portfolio as a Data Science & AI student at TU Dublin, showcasing my
 
 - **About:** my interests, practical experience and internship goals.
 - **Skills:** technologies grouped by area, from Python and SQL to testing and visualisation.
-- **Projects:** project summaries, key results, topic filters, screenshot galleries and separate GitHub links.
+- **Projects:** project summaries, key results, topic filters, screenshot galleries and repository or live demo links.
 - **Experience:** education at TU Dublin and a QA internship at Visma Tech.
 - **Certifications:** certificate previews that open at a larger size.
 - **Contact:** email, LinkedIn, GitHub and a downloadable CV.
@@ -26,7 +26,7 @@ The interface includes responsive layouts, glass-style controls, soft gradient b
 | [Smart Inventory & Supply Chain Management System](https://github.com/Askada21/Smart_Inventory_System) | Python and PostgreSQL retail analytics, dashboards and replenishment recommendations |
 | [Personal Study Tracker](https://github.com/Askada21/Study_Tracker)                                    | Python desktop application for recording and analysing study habits                  |
 | [Huawei TechArena](https://github.com/Askada21/Huawei_Hackathon)                                       | Team-based machine learning for recommendation click prediction                      |
-| [TWorkspace](https://github.com/Askada21/mongo)                                                        | QA and usability testing for a collaborative MongoDB-powered hackathon application   |
+| [TWorkspace](https://workspace-ystq.onrender.com)                                                      | QA and usability testing for a collaborative MongoDB-powered hackathon application   |
 | [Book Reservation System](https://github.com/Askada21/Book_Reservation_System-)                        | PHP and MySQL application for searching books and managing reservations              |
 
 ## Tech stack

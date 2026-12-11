@@ -126,11 +126,11 @@ export default function PortfolioSections() {
                 </ul>
                 <a
                   className="text-link"
-                  href={project.github}
+                  href={project.url}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  GitHub
+                  {project.linkLabel ?? 'GitHub'}
                   <span className="sr-only"> for {project.title} (opens in a new tab)</span>
                 </a>
               </div>
