@@ -70,6 +70,16 @@ export const projects: Project[] = [
       src: 'assets/projects/smart-inventory.png',
       alt: 'Sales Analytics dashboard with revenue metrics and a monthly revenue chart',
     },
+    screenshots: [
+      {
+        src: 'assets/projects/smart-inventory.png',
+        alt: 'Sales Analytics dashboard with revenue metrics and a monthly revenue chart',
+      },
+      {
+        src: 'assets/projects/smart-inventory-revenue.png',
+        alt: 'Estimated revenue charts comparing five stores and five product categories',
+      },
+    ],
   },
   {
     title: 'Personal Study Tracker',
