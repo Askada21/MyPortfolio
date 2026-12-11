@@ -1,11 +1,9 @@
 // About and Tech Stack are based on the supplied profile, CV and project repositories.
 // Projects and Experience retain editable draft copy.
 export const aboutParagraphs = [
-  "I'm a second-year Data Science & AI student at Technological University Dublin, based in Dublin, Ireland. My interests lie in data analytics and software development: understanding what data can tell us and building applications that solve practical problems.",
-  'I work mainly with Python and SQL, using databases such as PostgreSQL and SQLite to organise, analyse and visualise data. My projects include a Smart Inventory System with interactive dashboards for exploring retail sales and stock levels, and a Study Tracker that uses Pandas and Matplotlib to explore patterns in study habits, productivity and sleep.',
-  'During an international QA internship at Visma Tech in Porto, Portugal, I carried out manual functional and regression testing of a corporate planning application, reported defects and verified fixes while working with a multidisciplinary team. That experience strengthened my interest in software quality and the care that goes into building reliable applications.',
-  'I also joined the MongoDB Student Builder Day hackathon as a QA tester on TWorkspace, carrying out functional and usability testing and suggesting improvements to the user experience. Our team delivered and deployed a MongoDB-powered application within five hours and achieved a top-eight placement.',
-  "I'm looking for internship opportunities in Data Analytics and Software Development where I can contribute my skills, learn from experienced colleagues and work on real-world challenges. I enjoy collaborative projects that bring together analytical thinking, clear communication and practical problem-solving.",
+  "I'm a second-year Data Science & AI student at TU Dublin, based in Dublin, Ireland. I'm interested in data analytics and software development, using Python and SQL to explore data and build practical applications.",
+  'Through a QA internship at Visma Tech in Porto and the MongoDB Student Builder Day hackathon, I gained experience in software testing, reporting defects and working with development teams. I also build my own data analytics projects, including a Smart Inventory System and a Study Tracker.',
+  "I'm looking for a Data Analytics or Software Development internship where I can contribute my skills, learn from experienced colleagues and help solve real-world challenges.",
 ]
 
 export const skillGroups = [
