@@ -285,7 +285,8 @@ html {
     radial-gradient(ellipse 18rem 16rem at 45% 20%, #ffb09b14, transparent 90%);
 }
 
-.experience-card {
+.experience-card,
+.certification-card {
   position: relative;
   min-width: 0;
   padding: clamp(1.25rem, 2.5vw, 2rem);
@@ -315,7 +316,8 @@ html {
   content: '';
 }
 
-.experience-card > :last-child {
+.experience-card > :last-child,
+.certification-card > :last-child {
   margin-bottom: 0;
 }
 
@@ -630,4 +632,12 @@ body:has(.screenshot-dialog[open]) {
   .screenshot-stage .gallery-next {
     right: 0;
   }
+}
+
+.certification-card .project-gallery {
+  margin-top: 0;
+}
+.certification-list {
+  display: grid;
+  gap: 2rem;
 }

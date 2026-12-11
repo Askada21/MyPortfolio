@@ -1,6 +1,6 @@
 import { useId, useRef, useState, type KeyboardEvent } from 'react'
 
-export type Screenshot = { src: string; alt: string; kind?: 'illustration' }
+export type Screenshot = { src: string; alt: string; kind?: 'illustration' | 'certificate' }
 
 export default function ProjectScreenshot({
   title,
@@ -16,7 +16,7 @@ export default function ProjectScreenshot({
   const [index, setIndex] = useState(0)
   const slides = images?.length ? images : [image]
   const current = slides[index]
-  const label = current.kind === 'illustration' ? 'illustration' : 'screenshot'
+  const label = current.kind ?? 'screenshot'
   const src = `${import.meta.env.BASE_URL}${current.src}`
   const move = (step: number) =>
     setIndex((previous) => (previous + step + slides.length) % slides.length)

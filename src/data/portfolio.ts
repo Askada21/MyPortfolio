@@ -203,3 +203,18 @@ export const experience = [
       'Gained practical experience in software testing and quality assurance, learning how careful testing supports reliable applications and development workflows.',
   },
 ]
+
+export const certifications = [
+  {
+    title: 'INSIDE LVMH Certificate',
+    issuer: 'LVMH',
+    date: 'December 2026',
+    description:
+      'Completed the INSIDE LVMH programme covering the luxury industry, luxury and society, operations and supply chain, and retail and client experience. Explored how data analytics, AI and digital innovation can support business operations, supply chains and customer experience, connecting my technical studies with sustainability and business strategy.',
+    image: {
+      src: 'assets/certificates/lvmh-certificate.png',
+      alt: 'INSIDE LVMH certificate awarded to Daria Osypova, specialising in Operations and Supply Chain, Retail and Client Experience',
+      kind: 'certificate' as const,
+    },
+  },
+]

@@ -6,7 +6,7 @@ The hero and profile strip share the initial desktop viewport. The complete stri
 
 ## Section structure and backgrounds
 
-Existing section titles and personal copy are retained. The December reference guides the layout: prose beside the About title, labelled rows for Skills, metadata/detail rows and topic filters for Projects, dated glass cards with coral markers and bullet descriptions for Experience, two-column Certification entries, and a prominent email link plus social text links in Contact. The certification entry remains clearly labelled example copy.
+Existing section titles and personal copy are retained. The December reference guides the layout: prose beside the About title, labelled rows for Skills, metadata/detail rows and topic filters for Projects, dated glass cards with coral markers and bullet descriptions for Experience, glass Certification cards with expandable certificate images, and a prominent email link plus social text links in Contact. Certifications displays the supplied INSIDE LVMH credential.
 
 All scrolling sections use the existing dark-purple base. About, Projects and Certifications add pink/peach/purple CSS glows in varied fixed positions; other sections remain plain purple. Static variations avoid distracting movement and keep the result consistent on refresh. The home artwork stays unframed.
 
@@ -16,7 +16,7 @@ Project topic filters use the available project data (All, Data Analytics, Machi
 
 - `src/data/portfolio.ts`: biography from the supplied profile/CV and project-based skill groups; older project descriptions and experience entries still retain draft copy from `docs/archive/portfolio-content.md`.
 - `src/components/ProfileFacts.tsx`: the home-screen location/degree strip.
-- `src/components/PortfolioSections.tsx`: shared section layouts, project filters, Certifications example and Contact copy. Certifications is explicitly an example to replace with a completed course; no credential is claimed.
+- `src/components/PortfolioSections.tsx`: shared section layouts, project filters, Certifications cards and Contact copy.
 - `src/data/navigation.ts`: the section labels, IDs and header order.
 - `src/components/SocialLinks.tsx`: GitHub, LinkedIn and email links.
 - `src/pages/HomePage.tsx`: the header, hero, sections and footer.
@@ -61,3 +61,7 @@ Projects with images have an expandable preview beneath their title. Screenshots
 `ProjectScreenshot.tsx` provides a native modal dialog: close button, Escape, backdrop dismissal, background scroll lock, focus containment and return to the opener. GitHub links remain separate. Preview images load lazily, preserve their full aspect ratio within the frame, and include descriptive alternative text.
 
 Study Tracker uses five user-supplied screenshots (Dashboard, Study Records, SQL Queries, Analytics, Add Record). Circular glass previous/next buttons and left/right keyboard controls cycle through them, including in the enlarged viewer. A counter announces the current image. TWorkspace uses two screenshots: its landing page and the user-supplied workspace room with files and chat. Book Reservation uses five screenshots: Home, Login, Registration, Search and My Reservations, including the four images supplied in PHOTO1. All galleries share the same controls. Other projects with images retain their single-image previews. In the enlarged gallery, arrows sit in side gutters and the counter sits below the image so no controls cover screenshot content.
+
+## Certificate content
+
+The INSIDE LVMH Certificate is sourced from the supplied single-page LVMH.pdf and programme description. Its page is rendered as a local image in `public/assets/certificates/`, with a glass card, concise English description and enlarged native-dialog viewing. The issuer and December 2026 date are taken from the certificate. Text is editable in the `certifications` array in `src/data/portfolio.ts`.

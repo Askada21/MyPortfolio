@@ -1,5 +1,11 @@
 import { useState, type ReactNode } from 'react'
-import { aboutParagraphs, experience, projects, skillGroups } from '../data/portfolio'
+import {
+  aboutParagraphs,
+  certifications,
+  experience,
+  projects,
+  skillGroups,
+} from '../data/portfolio'
 import ProjectScreenshot from './ProjectScreenshot'
 import '../styles/sections.css'
 
@@ -146,22 +152,19 @@ export default function PortfolioSections() {
       </PortfolioSection>
 
       <PortfolioSection id="certifications" title="Certifications">
-        <p className="section-lead">Making room for what I learn next.</p>
-        <p>
-          This section can showcase completed courses, certifications and workshops, with a short
-          note on the skills gained and a link to each credential.
-        </p>
-        <article className="certification-example">
-          <div>
-            <p className="entry-label">Example entry, replace with your completed course</p>
-            <h3>Course or certification title</h3>
-            <p className="entry-organization">Provider, Year completed</p>
-          </div>
-          <p>
-            “Through this course, I developed my understanding of [topic] and practised [skill]. I
-            applied what I learned by [brief example].”
-          </p>
-        </article>
+        <p className="section-lead">Learning beyond the classroom.</p>
+        <div className="certification-list">
+          {certifications.map((certificate) => (
+            <article className="certification-card" key={certificate.title}>
+              <ProjectScreenshot title={certificate.title} image={certificate.image} />
+              <h3>{certificate.title}</h3>
+              <p className="entry-organization">
+                {certificate.issuer}, {certificate.date}
+              </p>
+              <p>{certificate.description}</p>
+            </article>
+          ))}
+        </div>
       </PortfolioSection>
 
       <PortfolioSection id="contact" title="Contact">
