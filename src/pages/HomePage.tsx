@@ -52,7 +52,7 @@ export default function HomePage() {
         <PortfolioSections />
       </main>
       <footer className="site-footer">
-        <p>Daria Osypova, Dublin, Ireland</p>
+        <p>Daria Osypova | Dublin, Ireland</p>
         <a href="#home">Back to top</a>
       </footer>
     </div>
