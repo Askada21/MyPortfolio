@@ -9,6 +9,23 @@ import {
 import ProjectScreenshot from './ProjectScreenshot'
 import '../styles/sections.css'
 
+const technologyNames = [...new Set(projects.flatMap((project) => project.technologies))]
+  .sort((a, b) => b.length - a.length)
+  .map((name) => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+const technologyPattern = new RegExp(`\\b(${technologyNames.join('|')})\\b`, 'gi')
+
+function highlightTechnologies(description: string) {
+  return description.split(technologyPattern).map((part, index) =>
+    index % 2 === 1 ? (
+      <span className="technology-accent" key={index}>
+        {part}
+      </span>
+    ) : (
+      part
+    ),
+  )
+}
+
 function PortfolioSection({
   id,
   title,
@@ -69,10 +86,6 @@ export default function PortfolioSections() {
       </PortfolioSection>
 
       <PortfolioSection id="projects" title="Projects">
-        <p className="section-lead">Learning by building.</p>
-        <p>
-          A selection of academic and hackathon projects that helped me put ideas into practice.
-        </p>
         <div className="project-filters" role="group" aria-label="Filter projects by topic">
           {projectTopics.map((item) => (
             <button
@@ -109,7 +122,7 @@ export default function PortfolioSections() {
                     images={project.screenshots}
                   />
                 )}
-                <p>{project.description}</p>
+                <p>{highlightTechnologies(project.description)}</p>
                 <ul className="technology-list" aria-label="Technologies used">
                   {project.technologies.map((technology) => (
                     <li key={technology}>{technology}</li>
@@ -131,7 +144,6 @@ export default function PortfolioSections() {
       </PortfolioSection>
 
       <PortfolioSection id="experience" title="Experience">
-        <p className="section-lead">Building skills through study and hands-on experience.</p>
         <div className="experience-list">
           {experience.map((entry) => (
             <article className="experience-entry" key={entry.title}>
@@ -149,7 +161,6 @@ export default function PortfolioSections() {
       </PortfolioSection>
 
       <PortfolioSection id="certifications" title="Certifications">
-        <p className="section-lead">Learning beyond the classroom.</p>
         <div className="certification-list">
           {certifications.map((certificate) => (
             <article className="certification-card" key={certificate.title}>

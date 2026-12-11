@@ -690,3 +690,8 @@ body:has(.screenshot-dialog[open]) {
   font-size: 1.125rem;
   line-height: 1.5;
 }
+
+.project-details .technology-list,
+.technology-accent {
+  color: #ffb09b;
+}
