@@ -41,6 +41,7 @@ type Project = {
   topics: string[]
   category: string
   description: string
+  highlights?: string[]
   technologies: string[]
   github: string
   screenshot?: { src: string; alt: string; kind?: 'illustration' }
@@ -53,7 +54,8 @@ export const projects: Project[] = [
     topics: ['Data Analytics'],
     category: 'Personal Project',
     description:
-      'A Python and PostgreSQL application that analyses 73,100 historical retail records across five stores and 20 products. Interactive dashboards explore sales, stock coverage and stockout risk, while configurable replenishment recommendations support inventory planning. Includes data quality validation and automated unit and integration tests.',
+      'I built a Python and PostgreSQL application to explore retail sales and inventory needs. Interactive dashboards reveal stockout risks and provide configurable replenishment recommendations, supported by data validation and automated tests.',
+    highlights: ['73,100 retail records', '5 stores', '20 products'],
     technologies: [
       'Python',
       'PostgreSQL',
@@ -75,7 +77,7 @@ export const projects: Project[] = [
     topics: ['Data Analytics'],
     category: 'Academic project',
     description:
-      'A desktop application that turns my manually recorded study observations into an explorable dataset. Python validates CSV records and loads them into SQLite; Pandas and Matplotlib analyse study time, productivity and sleep. The Tkinter interface includes a dashboard, record filters, SQL reports, eight analyses and a validated form for adding daily observations.',
+      'I built a desktop app to turn my daily study records into insights about study time, productivity and sleep. It brings together a Tkinter dashboard, SQL reports and eight analyses, with filters and a form for recording new sessions.',
     technologies: ['Python', 'SQLite', 'Pandas', 'Matplotlib', 'Tkinter'],
     github: 'https://github.com/Askada21/Study_Tracker',
     screenshot: {
@@ -110,7 +112,8 @@ export const projects: Project[] = [
     topics: ['Machine Learning', 'Hackathon'],
     category: 'Hackathon',
     description:
-      'Our seven-person student team developed a recommendation click prediction system for Phase 1 of Huawei Ireland TechArena. Working with over 6.8 million training rows, we explored LightGBM baselines, user–item history, matrix factorisation, temporal features and ensembles. We evaluated experiments with temporal validation and ROC AUC; our team did not advance to Phase 2.',
+      'As part of a seven-person team, I worked on recommendation click prediction for Huawei TechArena. We explored LightGBM, user–item history and ensembles, evaluating experiments with temporal validation and ROC AUC; we did not advance beyond Phase 1.',
+    highlights: ['6.8M+ training rows', '7-person team'],
     technologies: [
       'Python',
       'LightGBM',
@@ -125,7 +128,8 @@ export const projects: Project[] = [
     topics: ['Hackathon'],
     category: 'Hackathon',
     description:
-      'Conducted functional and usability testing, identifying software defects and recommending improvements to enhance the user experience. Collaborated with a development team to successfully deliver and deploy a MongoDB-powered application within a five-hour hackathon, achieving a top 8 team placement.',
+      'I tested a collaborative MongoDB-powered workspace, reporting functional defects and recommending usability improvements. Our team delivered and deployed the application during a five-hour hackathon, earning a top-eight placement.',
+    highlights: ['Built in 5 hours', 'Top-eight team placement'],
     technologies: ['Next.js', 'React', 'MongoDB', 'MongoDB Atlas Search', 'Vector Search'],
     github: 'https://github.com/Askada21/mongo',
     screenshot: {
@@ -148,7 +152,7 @@ export const projects: Project[] = [
     topics: ['Web'],
     category: 'Academic project',
     description:
-      'A PHP and MySQL library application where users can register, log in, search by title, author or category, and reserve or cancel available books. Includes session-based authentication, password hashing, prepared statements and reservation transactions, with a paginated catalogue and a personal reservations page.',
+      'I built a PHP and MySQL library application where readers can find books and manage reservations. It combines searchable listings and personal reservations with login, password hashing and prepared database statements.',
     technologies: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'XAMPP'],
     github: 'https://github.com/Askada21/Book_Reservation_System-',
     screenshot: {

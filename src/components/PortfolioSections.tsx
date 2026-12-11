@@ -118,6 +118,15 @@ export default function PortfolioSections() {
               </div>
               <div className="project-details">
                 <h3>{project.title}</h3>
+                {project.highlights && (
+                  <ul className="project-highlights" aria-label="Project highlights">
+                    {project.highlights.map((highlight) => (
+                      <li key={highlight}>
+                        <strong>{highlight}</strong>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {project.screenshot && (
                   <ProjectScreenshot
                     title={project.title}
