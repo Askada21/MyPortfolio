@@ -79,6 +79,14 @@ export const projects: Project[] = [
         src: 'assets/projects/smart-inventory-revenue.png',
         alt: 'Estimated revenue charts comparing five stores and five product categories',
       },
+      {
+        src: 'assets/projects/smart-inventory-performance.png',
+        alt: 'Inventory Performance dashboard showing average stock coverage across five stores',
+      },
+      {
+        src: 'assets/projects/smart-inventory-low-stock.png',
+        alt: 'Low Stock Analysis dashboard showing the stock threshold and low stock rates by store',
+      },
     ],
   },
   {
