@@ -10,23 +10,6 @@ import ProjectScreenshot from './ProjectScreenshot'
 import ActionLink from './ActionLink'
 import '../styles/sections.css'
 
-const technologyNames = [...new Set(projects.flatMap((project) => project.technologies))]
-  .sort((a, b) => b.length - a.length)
-  .map((name) => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
-const technologyPattern = new RegExp(`\\b(${technologyNames.join('|')})\\b`, 'gi')
-
-function highlightTechnologies(description: string) {
-  return description.split(technologyPattern).map((part, index) =>
-    index % 2 === 1 ? (
-      <span className="technology-accent" key={index}>
-        {part}
-      </span>
-    ) : (
-      part
-    ),
-  )
-}
-
 function PortfolioSection({
   id,
   title,
@@ -135,7 +118,7 @@ export default function PortfolioSections() {
                     images={project.screenshots}
                   />
                 )}
-                <p>{highlightTechnologies(project.description)}</p>
+                <p>{project.description}</p>
                 <ul className="technology-list" aria-label="Technologies used">
                   {project.technologies.map((technology) => (
                     <li key={technology}>{technology}</li>

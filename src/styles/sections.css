@@ -692,8 +692,7 @@ body:has(.screenshot-dialog[open]) {
   line-height: 1.5;
 }
 
-.project-details .technology-list,
-.technology-accent {
+.project-details .technology-list {
   color: #ffb09b;
 }
 
