@@ -169,7 +169,8 @@ export default function PortfolioSections() {
 
       <PortfolioSection id="contact" title="Contact">
         <p className="section-lead">
-          Let’s build something together and solve real-world challenges.
+          Let’s build something together and solve{' '}
+          <span className="contact-accent">real-world challenges</span>.
         </p>
         <a className="text-link contact-email" href="mailto:2424428@gmail.com">
           2424428@gmail.com

@@ -654,3 +654,7 @@ body:has(.screenshot-dialog[open]) {
   font-size: 1rem;
   line-height: 1.65;
 }
+
+.contact-accent {
+  color: #ffb09b;
+}
