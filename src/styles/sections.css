@@ -639,5 +639,18 @@ body:has(.screenshot-dialog[open]) {
 }
 .certification-list {
   display: grid;
-  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+.certification-card {
+  max-width: 28rem;
+  padding: 1.25rem;
+}
+.certification-card h3 {
+  font-size: 1.4rem;
+}
+.certification-card > p {
+  font-size: 1rem;
+  line-height: 1.65;
 }
