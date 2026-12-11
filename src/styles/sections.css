@@ -47,7 +47,7 @@ html {
 .section-projects,
 .section-certifications {
   background-image:
-    linear-gradient(#19052d66, #19052d66),
+    linear-gradient(#19052d99, #19052d99),
     radial-gradient(ellipse 20rem 18rem at var(--glow-x, 80%) 5%, #ffb09bcc, transparent 90%),
     radial-gradient(ellipse 20rem 18rem at var(--glow-y, 0%) 50%, #ce52bb99, transparent 90%),
     radial-gradient(ellipse 28rem 26rem at 100% 100%, #ff978d99, transparent 95%),
@@ -765,5 +765,18 @@ body:has(.screenshot-dialog[open]) {
   .project-entry {
     grid-template-columns: clamp(8rem, 12vw, 10rem) minmax(0, 1fr);
     gap: 1.5rem;
+  }
+}
+
+.section-inner h2 {
+  overflow-wrap: anywhere;
+}
+.portfolio-section :focus-visible {
+  outline: 3px solid #f1ceff;
+  outline-offset: 4px;
+}
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 1rem;
   }
 }

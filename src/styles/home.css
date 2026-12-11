@@ -266,7 +266,7 @@
   }
 
   .home-heading h1 {
-    font-size: clamp(4.25rem, 17vw, 6.5rem);
+    font-size: clamp(2.5rem, 15vw, 6.5rem);
   }
 
   .home-intro {
@@ -322,5 +322,11 @@
   .home-cover {
     display: block;
     min-height: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    position: static;
   }
 }
