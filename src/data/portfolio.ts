@@ -144,6 +144,16 @@ export const projects: Project[] = [
       src: 'assets/projects/tworkspace.jpg',
       alt: 'TWorkspace landing page with create workspace and join by PIN forms',
     },
+    screenshots: [
+      {
+        src: 'assets/projects/tworkspace.jpg',
+        alt: 'TWorkspace landing page with create workspace and join by PIN forms',
+      },
+      {
+        src: 'assets/projects/tworkspace-room.png',
+        alt: 'TWorkspace room showing shared files, a document preview and team chat',
+      },
+    ],
   },
   {
     title: 'Book Reservation System',
