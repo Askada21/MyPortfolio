@@ -7,6 +7,7 @@ import {
   skillGroups,
 } from '../data/portfolio'
 import ProjectScreenshot from './ProjectScreenshot'
+import ActionLink from './ActionLink'
 import '../styles/sections.css'
 
 const technologyNames = [...new Set(projects.flatMap((project) => project.technologies))]
@@ -192,8 +193,8 @@ export default function PortfolioSections() {
           Let’s build something together and solve{' '}
           <span className="contact-accent">real-world challenges</span>.
         </p>
-        <a className="text-link contact-email" href="mailto:2424428@gmail.com">
-          2424428@gmail.com
+        <a className="text-link contact-email" href="mailto:gcdariaosypova@gmail.com">
+          gcdariaosypova@gmail.com
         </a>
         <div className="contact-links">
           <a
@@ -212,6 +213,12 @@ export default function PortfolioSections() {
           >
             GitHub<span className="sr-only"> (opens in a new tab)</span>
           </a>
+          <ActionLink
+            href={`${import.meta.env.BASE_URL}assets/documents/Daria-Osypova-CV.pdf`}
+            download="Daria-Osypova-CV.pdf"
+          >
+            Download CV<span className="sr-only"> (PDF)</span>
+          </ActionLink>
         </div>
       </PortfolioSection>
     </>

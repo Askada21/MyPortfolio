@@ -5,7 +5,7 @@ const socialLinks = [
     href: 'https://www.linkedin.com/in/daria-osypova-31906a2aa/',
     icon: 'linkedin',
   },
-  { title: 'Email Daria', href: 'mailto:2424428@gmail.com', icon: 'email' },
+  { title: 'Email Daria', href: 'mailto:gcdariaosypova@gmail.com', icon: 'email' },
 ] as const
 
 export default function SocialLinks() {
