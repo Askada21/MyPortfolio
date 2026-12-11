@@ -1,5 +1,9 @@
 # Daria Osypova - Portfolio
 
+## Live demo
+
+[View the live portfolio](https://askada21.github.io/MyPortfolio/)
+
 <!-- A personal portfolio for Daria Osypova, an aspiring software engineer and Data Science & Artificial Intelligence student in Dublin, Ireland. The design follows the supplied botanical editorial mockup: dark earthy surfaces, warm serif typography, fine rules, technical labels, and original SVG illustrations.
 
 ## Features
