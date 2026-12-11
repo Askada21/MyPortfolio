@@ -695,3 +695,52 @@ body:has(.screenshot-dialog[open]) {
 .technology-accent {
   color: #ffb09b;
 }
+
+.project-entry {
+  border-top: 0;
+}
+.project-timeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-self: start;
+  width: fit-content;
+  max-width: 100%;
+  padding-bottom: 1.4rem;
+}
+.project-timeline > .entry-label {
+  width: 100%;
+  margin-bottom: 1.25rem;
+}
+.project-timeline-line {
+  position: relative;
+  flex: 1;
+  width: 2px;
+  min-height: 2rem;
+  background: linear-gradient(to bottom, #ff978d99, #ce52bb80 70%, #ce52bb00);
+}
+.project-timeline-line::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: #ff978d;
+  box-shadow:
+    0 0 0 5px #ff978d0d,
+    0 0 18px #ff978d66;
+}
+@media (max-width: 760px) {
+  .project-timeline {
+    padding-bottom: 0;
+  }
+  .project-timeline > .entry-label {
+    margin-bottom: 0;
+  }
+  .project-timeline-line {
+    display: none;
+  }
+}

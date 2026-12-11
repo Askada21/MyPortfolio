@@ -105,14 +105,17 @@ export default function PortfolioSections() {
         <div className="project-list">
           {visibleProjects.map((project) => (
             <article className="project-entry" key={project.title}>
-              <p className="entry-label">
-                {project.category.split(', ').map((part, index, parts) => (
-                  <span className="project-category-part" key={`${index}-${part}`}>
-                    {part}
-                    {index < parts.length - 1 ? ',' : ''}
-                  </span>
-                ))}
-              </p>
+              <div className="project-timeline">
+                <p className="entry-label">
+                  {project.category.split(', ').map((part, index, parts) => (
+                    <span className="project-category-part" key={`${index}-${part}`}>
+                      {part}
+                      {index < parts.length - 1 ? ',' : ''}
+                    </span>
+                  ))}
+                </p>
+                <span className="project-timeline-line" aria-hidden="true" />
+              </div>
               <div className="project-details">
                 <h3>{project.title}</h3>
                 {project.screenshot && (
