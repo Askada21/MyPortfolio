@@ -167,6 +167,25 @@ export const projects: Project[] = [
       src: 'assets/projects/book-reservation.png',
       alt: 'Book Reservation System home page with search and an illustrated bookshelf',
     },
+    screenshots: [
+      {
+        src: 'assets/projects/book-reservation.png',
+        alt: 'Book Reservation System home page with search and an illustrated bookshelf',
+      },
+      { src: 'assets/projects/book-login.png', alt: 'Book Reservation System login page' },
+      {
+        src: 'assets/projects/book-registration.png',
+        alt: 'Book Reservation System account registration form',
+      },
+      {
+        src: 'assets/projects/book-search.png',
+        alt: 'Book catalogue with category filters, search and available books',
+      },
+      {
+        src: 'assets/projects/book-reservations.png',
+        alt: 'Personal reservations page showing reserved books and cancellation controls',
+      },
+    ],
   },
 ]
 export const experience = [
