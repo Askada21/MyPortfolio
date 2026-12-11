@@ -24,7 +24,7 @@
 .site-name {
   flex-shrink: 0;
   font-size: 1.125rem;
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
 }
 
@@ -35,7 +35,7 @@
   justify-content: flex-end;
   gap: 0.5rem 1.75rem;
   font-size: 0.9375rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .home-navigation a {
@@ -78,9 +78,9 @@
 
 .home-heading h1 {
   margin: 0 0 1.5rem;
-  font-family: 'Anton', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(3.5rem, 6.8vw, 6.5rem);
-  font-weight: 400;
+  font-weight: 700;
   line-height: 1.12;
   letter-spacing: -0.025em;
 }
@@ -99,7 +99,7 @@
 }
 
 .home-role {
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .home-copy .home-description {
@@ -142,7 +142,7 @@
   color: #fff;
   background: linear-gradient(155deg, #ffffff30, #ffffff08 50%, #ffffff14), #84259ae6;
   font-size: 1.125rem;
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.35;
   text-align: center;
   text-decoration: none;
@@ -233,7 +233,7 @@
 }
 
 .sculpture-labels {
-  font-family: 'DM Mono', monospace;
+  font-family: 'Atkinson Hyperlegible', sans-serif;
   font-size: 32px;
   font-weight: 400;
 }

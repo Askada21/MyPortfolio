@@ -1,5 +1,5 @@
 :root {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'Atkinson Hyperlegible', sans-serif;
   color: #09070b;
   background: #fff;
   font-synthesis: none;
@@ -55,4 +55,13 @@ a {
     scroll-behavior: auto !important;
     transition: none !important;
   }
+}
+
+h1,
+h2,
+h3,
+.site-name,
+.home-role {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
 }
