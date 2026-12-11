@@ -56,6 +56,7 @@ type Project = {
   technologies: string[]
   github: string
   screenshot?: { src: string; alt: string; kind?: 'illustration' }
+  screenshots?: { src: string; alt: string }[]
 }
 
 export const projects: Project[] = [
@@ -90,9 +91,31 @@ export const projects: Project[] = [
     technologies: ['Python', 'SQLite', 'Pandas', 'Matplotlib', 'Tkinter'],
     github: 'https://github.com/Askada21/Study_Tracker',
     screenshot: {
-      src: 'assets/projects/study-tracker.png',
+      src: 'assets/projects/study-tracker-dashboard.png',
       alt: 'Study Tracker dashboard with session statistics and a subject study-hours chart',
     },
+    screenshots: [
+      {
+        src: 'assets/projects/study-tracker-dashboard.png',
+        alt: 'Study Tracker dashboard with study statistics and subject hours',
+      },
+      {
+        src: 'assets/projects/study-tracker-records.png',
+        alt: 'Study Records with filters and recorded study sessions',
+      },
+      {
+        src: 'assets/projects/study-tracker-sql.png',
+        alt: 'SQL Queries with total study hours by subject',
+      },
+      {
+        src: 'assets/projects/study-tracker-analytics.png',
+        alt: 'Analytics showing productivity by location',
+      },
+      {
+        src: 'assets/projects/study-tracker-add-record.png',
+        alt: 'Add Record form for entering a study session',
+      },
+    ],
   },
   {
     title: 'Huawei TechArena 2026 | Machine Learning-Based Click Prediction',

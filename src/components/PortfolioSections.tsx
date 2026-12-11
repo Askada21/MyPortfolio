@@ -100,7 +100,11 @@ export default function PortfolioSections() {
               <div className="project-details">
                 <h3>{project.title}</h3>
                 {project.screenshot && (
-                  <ProjectScreenshot title={project.title} image={project.screenshot} />
+                  <ProjectScreenshot
+                    title={project.title}
+                    image={project.screenshot}
+                    images={project.screenshots}
+                  />
                 )}
                 <p>{project.description}</p>
                 <ul className="technology-list" aria-label="Technologies used">
