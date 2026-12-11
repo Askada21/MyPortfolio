@@ -56,8 +56,8 @@ Four distinct projects were added from the supplied README files: Smart Inventor
 
 ## Project previews
 
-Each project has one expandable image beneath its title. Screenshots are stored locally in `public/assets/projects/` and use the GitHub Pages base path. Smart Inventory, Study Tracker and Book Reservation use original screenshots from their public repositories. TWorkspace uses a capture of the user-supplied public site at https://workspace-ystq.onrender.com/. Huawei uses a clearly labelled workflow illustration based on its README, without fabricated scores or a simulated application interface.
+Projects with images have an expandable preview beneath their title. Screenshots are stored locally in `public/assets/projects/` and use the GitHub Pages base path. Smart Inventory, Study Tracker and Book Reservation use original screenshots from their public repositories. TWorkspace uses a capture of the user-supplied public site at https://workspace-ystq.onrender.com/. Huawei currently has no image preview.
 
 `ProjectScreenshot.tsx` provides a native modal dialog: close button, Escape, backdrop dismissal, background scroll lock, focus containment and return to the opener. GitHub links remain separate. Preview images load lazily, preserve their full aspect ratio within the frame, and include descriptive alternative text.
 
-Study Tracker uses five user-supplied screenshots (Dashboard, Study Records, SQL Queries, Analytics, Add Record). Circular glass previous/next buttons and left/right keyboard controls cycle through them, including in the enlarged viewer. A counter announces the current image. Other projects retain their single-image previews.
+Study Tracker uses five user-supplied screenshots (Dashboard, Study Records, SQL Queries, Analytics, Add Record). Circular glass previous/next buttons and left/right keyboard controls cycle through them, including in the enlarged viewer. A counter announces the current image. Other projects with images retain their single-image previews. In the enlarged gallery, arrows sit in side gutters and the counter sits below the image so no controls cover screenshot content.

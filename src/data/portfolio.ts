@@ -131,11 +131,6 @@ export const projects: Project[] = [
       'Ensembling',
     ],
     github: 'https://github.com/Askada21/Huawei_Hackathon',
-    screenshot: {
-      src: 'assets/projects/huawei-workflow.svg',
-      alt: 'Illustrated click prediction workflow: candidate events, feature engineering, model ensembles and probabilities',
-      kind: 'illustration',
-    },
   },
   {
     title: 'TWorkspace | MongoDB Student Builder Day Hackathon',
