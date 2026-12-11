@@ -12,39 +12,27 @@ export const skillGroups = [
   {
     title: 'Python development',
     items: ['Python', 'Object-oriented programming', 'Tkinter'],
-    application:
-      'Building modular business logic in Smart Inventory System and a desktop interface for exploring and recording study sessions in Study Tracker.',
   },
   {
     title: 'Data analysis',
     items: ['Pandas', 'NumPy', 'Data cleaning', 'Aggregation'],
-    application:
-      'Preparing retail data, calculating sales and stock metrics, and exploring patterns in study habits, productivity and sleep.',
   },
   {
     title: 'Databases & SQL',
     items: ['SQL', 'PostgreSQL', 'SQLite', 'Psycopg2'],
-    application:
-      'Designing relational tables, writing joins and summary queries, and connecting Python applications to databases for inventory and study records.',
   },
   {
     title: 'Visualisation & dashboards',
     items: ['Streamlit', 'Plotly', 'Matplotlib'],
-    application:
-      'Creating interactive sales and inventory dashboards with Streamlit and Plotly, and study analytics charts with Matplotlib.',
   },
   {
     title: 'Testing & quality',
     items: ['pytest', 'Unit & integration testing', 'Mocking', 'Manual testing'],
-    application:
-      'Testing inventory logic and database interactions with pytest. Applying functional, regression and usability testing through my QA internship and TWorkspace hackathon role.',
   },
 
   {
     title: 'Tools & workflow',
     items: ['Git', 'Jupyter Notebook', 'DBeaver'],
-    application:
-      'Managing project versions, exploring datasets in notebooks, inspecting PostgreSQL tables and queries, and developing applications in VS Code.',
   },
 ]
 

@@ -52,19 +52,16 @@ export default function PortfolioSections() {
       </PortfolioSection>
 
       <PortfolioSection id="tech-stack" title="Skills">
-        <p className="section-lead">Python and SQL at the core of my work.</p>
-        <p>
-          I use these tools to take data from raw records to useful insights: cleaning and storing
-          it, exploring patterns, and building applications and dashboards. Here’s how I put them
-          into practice across my projects.
-        </p>
         <dl className="skills-table">
-          {skillGroups.map(({ title, items, application }) => (
+          {skillGroups.map(({ title, items }) => (
             <div className="skill-row" key={title}>
               <dt>{title}</dt>
               <dd>
-                <p className="skill-technologies">{items.join(', ')}</p>
-                <p className="skill-application">{application}</p>
+                <ul className="skill-tags">
+                  {items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </dd>
             </div>
           ))}
