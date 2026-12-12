@@ -5,6 +5,7 @@ import {
   experience,
   projects,
   skillGroups,
+  softSkills,
 } from '../data/portfolio'
 import ProjectScreenshot from './ProjectScreenshot'
 import ActionLink from './ActionLink'
@@ -53,20 +54,33 @@ export default function PortfolioSections() {
       </PortfolioSection>
 
       <PortfolioSection id="tech-stack" title="Skills">
-        <dl className="skills-table">
-          {skillGroups.map(({ title, items }) => (
-            <div className="skill-row" key={title}>
-              <dt>{title}</dt>
-              <dd>
-                <ul className="skill-tags">
-                  {items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </dd>
-            </div>
-          ))}
-        </dl>
+        <div className="skills-layout">
+          <section aria-labelledby="technical-skills-title">
+            <h3 id="technical-skills-title">Technical Skills</h3>
+            <dl className="skills-table">
+              {skillGroups.map(({ title, items }) => (
+                <div className="skill-row" key={title}>
+                  <dt>{title}</dt>
+                  <dd>
+                    <ul className="skill-tags">
+                      {items.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+          <section aria-labelledby="soft-skills-title">
+            <h3 id="soft-skills-title">Soft Skills</h3>
+            <ul className="soft-skills-list">
+              {softSkills.map((skill) => (
+                <li key={skill}>{skill}</li>
+              ))}
+            </ul>
+          </section>
+        </div>
       </PortfolioSection>
 
       <PortfolioSection id="projects" title="Projects">

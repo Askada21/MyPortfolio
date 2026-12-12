@@ -34,6 +34,14 @@ export const skillGroups = [
   },
 ]
 
+export const softSkills = [
+  'Teamwork & collaboration',
+  'Analytical thinking',
+  'Attention to detail',
+  'Clear communication',
+  'Adaptability',
+]
+
 type Project = {
   title: string
   topics: string[]
